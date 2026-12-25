@@ -1,6 +1,6 @@
 # My digital literacy & AI portfolio 
 ## about me
-One or two sentences: who you are and what you study.
+I’m a student passionate about learning, exploring technology, and understanding how Artificial Intelligence can improve our daily lives. I am currently studying and developing my knowledge of digital literacy, AI, and technology at CADT university.
 ## What I learned 
 - How to verify AI output
 - How to create prompt 
