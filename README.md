@@ -13,4 +13,4 @@ I’m a student passionate about learning, exploring technology, and understandi
 - Google Search: Used to research topics and cross-check information from different sources.
 - GitHub: Used to organize, document, and showcase my learning portfolio.
 ## Contact
-A professional link only (for example your linkedIn page)
+https://t.me/Muy_Ny
