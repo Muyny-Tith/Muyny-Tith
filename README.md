@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**Muyny-Tith/Muyny-Tith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# My digital literacy & AI portfolio 
+## about me
+One or two sentences: who you are and what you study.
+## What I learned 
+- How to verify AI output
+- How to create prompt 
+- How AI works 
+- How to use AI in a right way
+- Able to choose the right tools for works
+## Tools I used
+-Zetero: saved and cited sources 
+-(one line per tool)
+## Contact
+A professional link only (for example your linkedIn page)
